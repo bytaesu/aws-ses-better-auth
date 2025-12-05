@@ -7,9 +7,13 @@
     "build": "next build",
     "start": "next start",
     "lint": "biome check",
+    "lint:fix": "biome check . --fix --unsafe",
     "format": "biome format --write"
   },
   "dependencies": {
+    "@aws-sdk/client-sesv2": "^3.943.0",
+    "@react-email/components": "^1.0.1",
+    "better-auth": "^1.4.5",
     "next": "16.0.7",
     "react": "19.2.0",
     "react-dom": "19.2.0"
